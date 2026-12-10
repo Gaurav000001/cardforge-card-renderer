@@ -1,0 +1,44 @@
+{
+  "name": "@gaurav-ganguly/cardforge-card-renderer",
+  "version": "0.1.0",
+  "description": "Pure TypeScript renderer for CardForge ID card layouts. Turns layout JSON into SVG.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "cardforge",
+    "id-card",
+    "svg",
+    "renderer"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

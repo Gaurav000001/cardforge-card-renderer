@@ -1,6 +1,6 @@
 {
   "name": "@gaurav-ganguly/cardforge-card-renderer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pure TypeScript renderer for CardForge ID card layouts. Turns layout JSON into SVG.",
   "type": "module",
   "main": "./dist/index.js",
